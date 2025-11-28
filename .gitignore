@@ -1,0 +1,10 @@
+node_modules
+.expo
+.expo-shared
+.vscode
+.DS_Store
+android
+ios
+.env
+npm-debug.log
+yarn-error.log
